@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap');
+
+:root {
+  --seollem: #7C3AED;
+  --seollem-dark: #5B21B6;
+  --seollem-light: #F3F0FF;
+}
+
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background: #F8F7FF;
+  color: #1a1a2e;
+}
+
+.drop-active {
+  border-color: var(--seollem) !important;
+  background: var(--seollem-light) !important;
+}
